@@ -1,0 +1,77 @@
+{
+  "book_id": "romantic-german-documentary-power-corruption",
+  "title": "The Patient Shape of the River",
+  "tagline": "A historian and a filmmaker navigate the murky waters of the Rhine, uncovering the submerged truths and corrupt currents that shaped a nation.",
+  "target_words": 70270,
+  "actual_words": 70270,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Taming of Nature",
+    "The Corruption of Memory",
+    "Infrastructure as Power",
+    "Documentation as Interrogation"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Black Artery",
+      "words": 5855
+    },
+    {
+      "ch": 2,
+      "title": "A Symphony of Diesel",
+      "words": 5855
+    },
+    {
+      "ch": 3,
+      "title": "Pinpricks in Black Velvet",
+      "words": 5855
+    },
+    {
+      "ch": 4,
+      "title": "A Fine Grit in the Coffee",
+      "words": 5855
+    },
+    {
+      "ch": 5,
+      "title": "A Tunnel of Black Trunks",
+      "words": 5855
+    },
+    {
+      "ch": 6,
+      "title": "The Hunter's Den",
+      "words": 5855
+    },
+    {
+      "ch": 7,
+      "title": "Oiled Obsidian",
+      "words": 5855
+    },
+    {
+      "ch": 8,
+      "title": "Heretics in the Nave",
+      "words": 5855
+    },
+    {
+      "ch": 9,
+      "title": "A Viscous Yellow Pool",
+      "words": 5855
+    },
+    {
+      "ch": 10,
+      "title": "A Beige Waiting Room",
+      "words": 5855
+    },
+    {
+      "ch": 11,
+      "title": "The Papery Scent of Sin",
+      "words": 5855
+    },
+    {
+      "ch": 12,
+      "title": "The Patient Shape",
+      "words": 5855
+    }
+  ]
+}
